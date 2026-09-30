@@ -8,12 +8,12 @@
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/drone-work-command-v2.png" width="360" alt="殖民者指挥浮游炮工作"><br>工作指挥 · 轻型与中型浮游炮</td>
-<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/heavy-formation-volley-v2.png" width="360" alt="重型浮游炮半圆阵齐射"><br>重型阵列 · 半圆阵与集火齐射</td>
+<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/drone-work-command-v2.png" width="360" alt="殖民者指挥浮游炮工作"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/heavy-formation-volley-v2.png" width="360" alt="重型浮游炮半圆阵齐射"></td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/star-ring-domain-v2.png" width="360" alt="星环领域技能"><br>星环 · 旋转领域与电弧效果</td>
-<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/final-verdict-rift-slash-v2.png" width="360" alt="终裁空间裂隙斩击"><br>终裁 · 双机巨剑与空间裂隙</td>
+<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/star-ring-domain-v2.png" width="360" alt="星环领域技能"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/promo/final-verdict-rift-slash-v2.png" width="360" alt="终裁空间裂隙斩击"></td>
 </tr>
 </table>
 
