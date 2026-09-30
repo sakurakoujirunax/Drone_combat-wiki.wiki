@@ -6,14 +6,7 @@
 
 ## 浮游炮图鉴
 
-<div>
-<img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg" width="170" alt="掠星轻型机体">
-<img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg" width="170" alt="天衡中型机体">
-<img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg" width="170" alt="玄垒重型机体">
-<img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg" width="170" alt="逐光突刺机体">
-<img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg" width="170" alt="双曜剪刃机体">
-<img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg" width="170" alt="星环机体">
-</div>
+<p><img src="https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg" width="100%" alt="浮游炮组件概览"></p>
 
 外观会随核心代际、装甲、喷焰和战斗特效变化。星环为单机环体；终裁平时收拢，使用技能时才展开巨剑。
 
@@ -31,8 +24,6 @@
 4. 完成组装后，把浮游炮送入浮游炮陈列舱，再选择适格者进行同调。
 5. 在控制界面调整编队和自动辅助工作；无法同调时检查浮游炮组完整性与适格者剩余容量。
 
-![圣痕铸台](https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg)
-![浮游炮陈列舱](https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg)
 
 ## 主要玩法
 
@@ -82,7 +73,6 @@
 
 单块容量＝质量×能量密度；多块电池容量累加，输出功率递减增益，最多 16 块。
 
-![纳米结构电池](https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg)
 
 | 电池 | 质量 | 能量密度 | 最大输出 | 充电功率 | 效率 | 固定材料 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -99,8 +89,6 @@
 
 “能量”是单次攻击请求，“能效”参与伤害换算；电池输出、推进耗能、核心倍率和护甲都会改变结果。
 
-![近战驱动图标](https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg)
-![远程武装图集](https://raw.githubusercontent.com/sakurakoujirunax/Drone_combat-wiki/main/component-overview.svg)
 
 | 武装 | 兼容与效果 | 质量/规模 | 能量/能效 | 射程/冷却 | 固定材料与关键研究 |
 | --- | --- | ---: | ---: | ---: | --- |
