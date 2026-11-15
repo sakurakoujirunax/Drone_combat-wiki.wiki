@@ -1,0 +1,21 @@
+**浮游炮 Wiki · 章节导航**
+
+[打开完整页面](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki)
+
+- [浮游炮图鉴](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%B5%AE%E6%B8%B8%E7%82%AE%E5%9B%BE%E9%89%B4)
+- [安装要求](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%AE%89%E8%A3%85%E8%A6%81%E6%B1%82)
+- [如何开始](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B)
+- [主要玩法](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E4%B8%BB%E8%A6%81%E7%8E%A9%E6%B3%95)
+- [任务激活条件](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E4%BB%BB%E5%8A%A1%E6%BF%80%E6%B4%BB%E6%9D%A1%E4%BB%B6)
+- [浮游炮遗迹主线](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%B5%AE%E6%B8%B8%E7%82%AE%E9%81%97%E8%BF%B9%E4%B8%BB%E7%BA%BF)
+- [机械族主线](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%9C%BA%E6%A2%B0%E6%97%8F%E4%B8%BB%E7%BA%BF)
+- [可重复的机械族任务](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%8F%AF%E9%87%8D%E5%A4%8D%E7%9A%84%E6%9C%BA%E6%A2%B0%E6%97%8F%E4%BB%BB%E5%8A%A1)
+- [任务未出现的排查](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%BB%A1%E8%B6%B3%E6%9D%A1%E4%BB%B6%E5%8D%B4%E6%B2%A1%E6%9C%89%E4%BB%BB%E5%8A%A1%E6%97%B6)
+- [组件总览](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E7%BB%84%E4%BB%B6%E6%80%BB%E8%A7%88)
+- [机体框架（7 种）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%9C%BA%E4%BD%93%E6%A1%86%E6%9E%B67-%E7%A7%8D)
+- [控制核心（9 种）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%8E%A7%E5%88%B6%E6%A0%B8%E5%BF%839-%E7%A7%8D)
+- [能量电池（8 种）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E8%83%BD%E9%87%8F%E7%94%B5%E6%B1%A08-%E7%A7%8D)
+- [武装（11 种）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%AD%A6%E8%A3%8511-%E7%A7%8D)
+- [推进器（6 种）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%8E%A8%E8%BF%9B%E5%99%A86-%E7%A7%8D)
+- [铭纹涂装（6 种）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E9%93%AD%E7%BA%B9%E6%B6%82%E8%A3%856-%E7%A7%8D)
+- [属性怎么算](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%B1%9E%E6%80%A7%E6%80%8E%E4%B9%88%E7%AE%97)

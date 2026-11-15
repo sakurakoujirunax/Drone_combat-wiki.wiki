@@ -2,7 +2,7 @@
 
 《环世界》1.6 的浮游炮制造、同调与战斗系统。以下数值是单个组件的基础值，最终面板会受材料、组件数量、核心代际、升阶和植入物影响，以游戏内组装预览为准。
 
-**快速导航：** [入门](#如何开始) · [任务激活](#任务激活条件) · [机体](#机体框架) · [核心](#控制核心) · [电池](#能量电池) · [武装](#武装) · [推进器](#推进器) · [铭纹](#铭纹涂装) · [属性](#属性怎么算)
+**快速导航：** [入门](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B) · [任务激活](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E4%BB%BB%E5%8A%A1%E6%BF%80%E6%B4%BB%E6%9D%A1%E4%BB%B6) · [机体](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%9C%BA%E4%BD%93%E6%A1%86%E6%9E%B67-%E7%A7%8D) · [核心](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%8E%A7%E5%88%B6%E6%A0%B8%E5%BF%839-%E7%A7%8D) · [电池](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E8%83%BD%E9%87%8F%E7%94%B5%E6%B1%A08-%E7%A7%8D) · [武装](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%AD%A6%E8%A3%8511-%E7%A7%8D) · [推进器](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%8E%A8%E8%BF%9B%E5%99%A86-%E7%A7%8D) · [铭纹](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E9%93%AD%E7%BA%B9%E6%B6%82%E8%A3%856-%E7%A7%8D) · [属性](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%B1%9E%E6%80%A7%E6%80%8E%E4%B9%88%E7%AE%97)
 
 ## 浮游炮图鉴
 
