@@ -11,6 +11,7 @@
   - [重型半圆阵与终裁](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-3-%E9%87%8D%E5%9E%8B%E5%8D%8A%E5%9C%86%E9%98%B5%E4%B8%8E%E7%BB%88%E8%A3%81)
   - [星环领域与 6 种铭纹技能](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-4-%E6%98%9F%E7%8E%AF%E9%A2%86%E5%9F%9F%E4%B8%8E-6-%E7%A7%8D%E9%93%AD%E7%BA%B9%E4%B8%BB%E5%8A%A8%E6%8A%80%E8%83%BD)
   - [陈列舱防卫与能源设施](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-5-%E9%99%88%E5%88%97%E8%88%B1%E9%98%B2%E5%8D%AB%E5%8D%8F%E8%AE%AE%E4%B8%8E%E8%83%BD%E6%BA%90%E8%AE%BE%E6%96%BD)
+  - [广播台与适格者袭击](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-6-%E5%B9%BF%E6%92%AD%E5%8F%B0%E4%B8%8E%E9%80%82%E6%A0%BC%E8%80%85%E8%A2%AD%E5%87%BB)
 - [两条主线任务与触发条件](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E4%B8%A4%E6%9D%A1%E4%B8%BB%E7%BA%BF%E4%BB%BB%E5%8A%A1%E4%B8%8E%E8%A7%A6%E5%8F%91%E6%9D%A1%E4%BB%B6)
   - [浮游炮遗迹主线（4 阶段）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-1-%E6%B5%AE%E6%B8%B8%E7%82%AE%E9%81%97%E8%BF%B9%E4%B8%BB%E7%BA%BF4-%E9%98%B6%E6%AE%B5)
   - [机械族主线](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-2-%E6%9C%BA%E6%A2%B0%E6%97%8F%E4%B8%BB%E7%BA%BFbiotech--odyssey)

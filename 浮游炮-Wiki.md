@@ -11,7 +11,7 @@
 | 模块 | 直达章节 |
 | --- | --- |
 | **入门与总览** | [浮游炮图鉴](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%B5%AE%E6%B8%B8%E7%82%AE%E5%9B%BE%E9%89%B4) · [安装与兼容](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%AE%89%E8%A3%85%E8%A6%81%E6%B1%82%E7%89%88%E6%9C%AC%E4%B8%8E%E5%85%BC%E5%AE%B9%E6%80%A7) · [快速上手](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B) |
-| **核心玩法** | [构装与校验](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-1-%E8%87%AA%E7%94%B1%E6%9E%84%E8%A3%85%E4%B8%8E%E8%AE%BE%E8%AE%A1%E6%A0%A1%E9%AA%8C) · [工作与接班](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-2-%E6%AE%96%E6%B0%91%E5%9C%B0%E5%B7%A5%E4%BD%9C%E4%B8%8E%E5%88%B6%E4%BD%9C%E6%8E%A5%E7%8F%AD) · [重炮与终裁](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-3-%E9%87%8D%E5%9E%8B%E5%8D%8A%E5%9C%86%E9%98%B5%E4%B8%8E%E7%BB%88%E8%A3%81) · [星环领域与 6 种技能](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-4-%E6%98%9F%E7%8E%AF%E9%A2%86%E5%9F%9F%E4%B8%8E-6-%E7%A7%8D%E9%93%AD%E7%BA%B9%E4%B8%BB%E5%8A%A8%E6%8A%80%E8%83%BD) · [陈列舱与充电](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-5-%E9%99%88%E5%88%97%E8%88%B1%E9%98%B2%E5%8D%AB%E5%8D%8F%E8%AE%AE%E4%B8%8E%E8%83%BD%E6%BA%90%E8%AE%BE%E6%96%BD) |
+| **核心玩法** | [构装与校验](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-1-%E8%87%AA%E7%94%B1%E6%9E%84%E8%A3%85%E4%B8%8E%E8%AE%BE%E8%AE%A1%E6%A0%A1%E9%AA%8C) · [工作与接班](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-2-%E6%AE%96%E6%B0%91%E5%9C%B0%E5%B7%A5%E4%BD%9C%E4%B8%8E%E5%88%B6%E4%BD%9C%E6%8E%A5%E7%8F%AD) · [重炮与终裁](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-3-%E9%87%8D%E5%9E%8B%E5%8D%8A%E5%9C%86%E9%98%B5%E4%B8%8E%E7%BB%88%E8%A3%81) · [星环领域与 6 种技能](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-4-%E6%98%9F%E7%8E%AF%E9%A2%86%E5%9F%9F%E4%B8%8E-6-%E7%A7%8D%E9%93%AD%E7%BA%B9%E4%B8%BB%E5%8A%A8%E6%8A%80%E8%83%BD) · [陈列舱与充电](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-5-%E9%99%88%E5%88%97%E8%88%B1%E9%98%B2%E5%8D%AB%E5%8D%8F%E8%AE%AE%E4%B8%8E%E8%83%BD%E6%BA%90%E8%AE%BE%E6%96%BD) · [广播台](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-6-%E5%B9%BF%E6%92%AD%E5%8F%B0%E4%B8%8E%E9%80%82%E6%A0%BC%E8%80%85%E8%A2%AD%E5%87%BB) |
 | **剧情与终局** | [遗迹主线（4 阶段）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-1-%E6%B5%AE%E6%B8%B8%E7%82%AE%E9%81%97%E8%BF%B9%E4%B8%BB%E7%BA%BF4-%E9%98%B6%E6%AE%B5) · [机械族主线](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-2-%E6%9C%BA%E6%A2%B0%E6%97%8F%E4%B8%BB%E7%BA%BFbiotech--odyssey) · [新机械族与女皇](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-3-%E6%96%B0%E6%9C%BA%E6%A2%B0%E6%97%8F%E5%8D%95%E4%BD%8D%E4%B8%8E%E7%BB%88%E5%B1%80%E9%A6%96%E9%A2%86) · [战利品与光刻机](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-4-%E7%82%BD%E7%84%B0%E5%A5%B3%E7%9A%87%E6%88%98%E5%88%A9%E5%93%81%E4%B8%8E%E4%BB%BF%E5%88%B6%E5%85%89%E5%88%BB%E6%9C%BA) · [可重复任务](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-5-%E5%8F%AF%E9%87%8D%E5%A4%8D%E7%9A%84%E6%9C%BA%E6%A2%B0%E6%97%8F%E4%BB%BB%E5%8A%A1) · [未触发排查](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-6-%E4%BB%BB%E5%8A%A1%E6%9C%AA%E8%A7%A6%E5%8F%91%E6%8E%92%E6%9F%A5%E6%B8%85%E5%8D%95) |
 | **48 组件速查** | [机体（7）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%9C%BA%E4%BD%93%E6%A1%86%E6%9E%B67-%E7%A7%8D) · [核心（10）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%8E%A7%E5%88%B6%E6%A0%B8%E5%BF%8310-%E7%A7%8D) · [电池（8）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E8%83%BD%E9%87%8F%E7%94%B5%E6%B1%A08-%E7%A7%8D) · [武装（11）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%AD%A6%E8%A3%8511-%E7%A7%8D) · [推进器（6）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%8E%A8%E8%BF%9B%E5%99%A86-%E7%A7%8D) · [铭纹（6）](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E9%93%AD%E7%BA%B9%E6%B6%82%E8%A3%856-%E7%A7%8D) |
 | **公式与排错** | [属性计算公式](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E5%B1%9E%E6%80%A7%E8%AE%A1%E7%AE%97%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5) · [模组选项与 FAQ](https://github.com/sakurakoujirunax/Drone_combat-wiki/wiki/%E6%B5%AE%E6%B8%B8%E7%82%AE-Wiki#user-content-%E6%A8%A1%E7%BB%84%E9%80%89%E9%A1%B9%E4%B8%8E%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5) |
@@ -122,6 +122,92 @@
 - **床头充电柜与无线充电塔**：
   - **床头充电柜**（1200 W）与**无线充电塔**（100 W）可为适格者补充辉素；无线充电塔同时可扩展浮游炮的工作范围。
   - 可在模组选项中勾选**“允许无线充电塔穿墙连接”**，开启后无线充电与工作范围扩展不再检查视线（仍保留距离、同阵营与塔网连通规则）。
+
+### 6. 广播台与适格者袭击
+
+**残片代际决定敌方适格者的配置，实际装入的枚数决定每波适格者的人数上限。** 在“配置广播”里选好残片，等殖民者搬入后开启广播。普通广播和短脉冲都不消耗残片。
+
+#### 残片代际与敌方配置
+
+| 代际 | 广播残片 | 敌方浮游炮核心代际 | 植入体等级上限 | 本代新增效果 |
+| ---: | --- | ---: | ---: | --- |
+| 1 | 初曦 | 1 | 无 | — |
+| 2 | 霜蓝 | 1～2 | 无 | — |
+| 3 | 翠涌 | 1～3 | 3 级 | 可装低级植入体 |
+| 4 | 烁金 | 2～4 | 3 级 | 辉幕协议、铁幕协议均至少 1 级 |
+| 5 | 玄渊 | 3～5 | 3 级 | — |
+| 6 | 紫晶 | 4～6 | 6 级 | 可装中级植入体 |
+| 7 | 赤宸 | 5～7 | 6 级 | — |
+| 8 | 紫垣 | 6～8 | 6 级 | 短脉冲袭击全队共携带 1～2 个人格核心 |
+| 9 | 曦樱 | 7～9 | 9 级 | 可装高级植入体和仿生体，每人有 15% 概率获得完全体配置 |
+
+高代际继承前面各代的新增效果。植入体上限只适用于本模组的额外植入体。每名适格者能带多少浮游炮取决于同调容量。
+
+#### 残片数量与适格者人数上限
+
+人数上限按斐波那契数列增长。只计算台内所选残片的实际库存，尚未搬入的数量不计入。
+
+| 残片数量（枚） | 适格者人数上限 |
+| ---: | ---: |
+| 1 | 1 |
+| 2 | 1 |
+| 3 | 2 |
+| 4 | 3 |
+| 5 | 5 |
+| 6 | 8 |
+| 7 | 13 |
+| 8 | 21 |
+| 9 | 34 |
+| 10 | 55 |
+| 11 | 89 |
+| 12 | 144 |
+| 13 | 233 |
+| 14 | 377 |
+| 15 | 610 |
+| 20 | 6,765 |
+
+#### 普通袭击中的适格者
+
+普通广播会把来袭人形敌人中的一部分转为适格者，中心空投除外。转换人数取上表上限与**标准袭击人数的四分之一（向下取整）**中的较小值。
+
+| 残片数量（枚） | 20 人袭击 | 40 人袭击 | 100 人袭击 | 200 人袭击 |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 1 | 1 | 1 | 1 |
+| 3 | 2 | 2 | 2 | 2 |
+| 5 | 5 | 5 | 5 | 5 |
+| 6 | 5 | 8 | 8 | 8 |
+| 7 | 5 | 10 | 13 | 13 |
+| 8 | 5 | 10 | 21 | 21 |
+| 9 | 5 | 10 | 25 | 34 |
+| 10 | 5 | 10 | 25 | 50 |
+
+启用 **Elite Raid Plus** 时，标准人数会参考压缩前的袭击规模。三级及以上精英可以突破四分之一限制，仍与其他适格者共用残片数量对应的总上限。
+
+#### 普通广播与短脉冲超频
+
+“短脉冲超频”主动召来一波纯适格者，约 1 个游戏小时后从地图边缘进攻，发射台冷却 3 天。人数由发射时的威胁点数决定，受残片数量上限约束，免除四分之一限制。
+
+假设袭击点数可生成 40 名人形敌人，且不计精英强化，两种方式的人数如下。
+
+| 广播配置 | 普通袭击中的适格者上限 | 短脉冲适格者人数 |
+| --- | ---: | ---: |
+| 初曦 × 5 | 5 | 5 |
+| 翠涌 × 8 | 10 | 21 |
+| 紫晶 × 10 | 10 | 40 |
+| 曦樱 × 1 | 1 | 1 |
+| 曦樱 × 8 | 10 | 21 |
+| 曦樱 × 10 | 10 | 40 |
+
+#### 多座广播台如何选取
+
+同一张地图只取一座正常运行的广播台。优先选残片代际最高的，同代取库存最多的，各台库存不相加。短脉冲在发射时锁定这座台的代际和数量。
+
+| 广播台 A | 广播台 B | 实际生效 |
+| --- | --- | --- |
+| 初曦 × 100 | 曦樱 × 1 | 曦樱 × 1 |
+| 紫晶 × 10 | 紫晶 × 5 | 紫晶 × 10 |
+| 赤宸 × 20 | 紫垣 × 3 | 紫垣 × 3 |
+| 曦樱 × 5 | 曦樱 × 5 | 曦樱 × 5 |
 
 ---
 
